@@ -1,2 +1,2 @@
 # Accelerating Furnace
-The accelerating furnace is a furnace that runs off RF. It will slowly accelerate aslong as it has materials to smelt in it and has the ability to do so. If there are no materials inside it will deaccelerate. It has a max speed of ~1 item/tick. 
+The accelerating furnace is a furnace that runs off RF. It will slowly accelerate aslong as it has materials to smelt in it and has the ability to do so. If there are no materials inside it will deccelerate. It has a max speed of ~1 item/tick. 
