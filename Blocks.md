@@ -8,3 +8,5 @@ The fluid bath is a crafting block used to bathe items in fluid with an optional
 The soldering table is another crafting block which infuses molten metal (typically solder) into a crafting recipe, allowing for the crafting of circuits and electrical components.
 # Saturator
 The saturator takes the food from its gui and feeds any player that needs food in the radius.
+# Beacon Generator
+The beacon generator, when placed above a beacon (any height above it) will generate power passively based on the beacons power level (aka the pyramid of blocks below the beacon).
